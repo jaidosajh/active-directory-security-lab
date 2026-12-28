@@ -1,0 +1,2 @@
+# Privileged account status audit
+On an authorized isolated domain with RSAT ActiveDirectory module, run `./scripts/Get-PrivilegedAccountAudit.ps1 -InactiveDays 90 -OutputPath <private-path>/audit.json`. This read-only query covers recursive Domain Admins membership in the current domain, not all privileged roles. LastLogonDate is replicated and approximate; missing timestamps and failed lookups require review. Never disable accounts solely from this report. Keep output outside Git. Live domain validation is pending.

@@ -82,3 +82,7 @@ The sample dataset contains synthetic event-shaped records and demonstrates thre
 ## References
 
 See [official references](docs/references.md). The Microsoft WEF guide explains forwarding selected event channels to a Windows Event Collector. Microsoft describes Sysmon as telemetry collection; analysis is performed by a downstream collector or SIEM. Sigma provides a vendor-neutral rule specification.
+
+## Additional maintenance module
+
+See [privileged account audit](docs/privileged-account-audit.md) for scope, usage and validation limitations.
